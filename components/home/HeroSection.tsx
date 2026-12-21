@@ -16,6 +16,8 @@ export function HeroSection() {
         loop
         playsInline
         preload="metadata"
+        poster="/hero-poster.jpg"
+        aria-hidden="true"
       >
         <source src="/hero-background.mp4" type="video/mp4" />
       </video>

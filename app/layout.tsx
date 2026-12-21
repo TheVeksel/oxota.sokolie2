@@ -3,6 +3,7 @@ import { Footer } from "../components/site/Footer";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import YandexMetrika from "@/components/site/YandexMetrika";
+import { siteName, siteUrl } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,26 +15,37 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteDescription =
+  "Охотничьи угодья в Соколье: охота в Ленинградской области, Всеволожский район, на лося, кабана, пушнину и птицу с проживанием в гостевых домах.";
+
 export const metadata: Metadata = {
-  title: "Охота в Соколье",
-  description:
-    "Охота в Ленинградской обласи, Всеволожск с проживанием",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Охота в Соколье — охотничьи угодья в Ленинградской области",
+    template: `%s | ${siteName}`,
+  },
+  description: siteDescription,
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: "/logo.jpg",
     apple: "/logo.jpg",
     shortcut: "/logo.jpg",
   },
   openGraph: {
-    title: "Охота в Соколье",
-    description:
-      "Охота в Ленинградской обласи, Всеволожск с проживанием",
+    type: "website",
+    locale: "ru_RU",
+    siteName,
+    url: "/",
+    title: siteName,
+    description: siteDescription,
     images: ["/logo.jpg"],
   },
   twitter: {
     card: "summary",
-    title: "Охота в Соколье",
-    description:
-      "Охота в Ленинградской обласи, Всеволожск с проживанием",
+    title: siteName,
+    description: siteDescription,
     images: ["/logo.jpg"],
   },
 };

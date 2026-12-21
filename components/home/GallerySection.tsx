@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
@@ -33,11 +34,12 @@ export function GallerySection() {
                 : "md:min-h-60"
             }`}
           >
-            <div
-              className="absolute inset-0 bg-cover bg-center transition duration-500 hover:scale-[1.03]"
-              style={{
-                backgroundImage: `linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0.10)), url('${item.image}')`,
-              }}
+            <Image
+              src={item.image}
+              alt={item.alt}
+              fill
+              sizes="(min-width: 1280px) 66vw, (min-width: 768px) 100vw, 100vw"
+              className="object-cover transition duration-500 hover:scale-[1.03]"
             />
             <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/10 to-transparent" />
             <div className="relative flex h-full items-end justify-between p-5 sm:p-6">
