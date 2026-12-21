@@ -1,0 +1,33 @@
+name: Deploy to Yandex Object Storage
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-yandex
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # Пока в настройках репозитория не задана переменная YC_BUCKET, деплой пропускается.
+    if: ${{ vars.YC_BUCKET != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Upload to Object Storage
+        run: ./scripts/deploy-yandex.sh
+        env:
+          BUCKET: ${{ vars.YC_BUCKET }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.YC_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.YC_SECRET_ACCESS_KEY }}
