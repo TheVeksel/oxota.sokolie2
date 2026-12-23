@@ -114,8 +114,21 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="mt-8 border-t border-white/10 pt-5 text-sm text-white/48">
-            © 2024 МОО «Союз ООРО Всеволожского района Ленинградской области». Все права защищены.
+          <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-5 text-sm text-white/48 md:flex-row md:items-center md:justify-between">
+            <p>
+              © 2024 МОО «Союз ООРО Всеволожского района Ленинградской области». Все права защищены.
+            </p>
+            <p className="shrink-0">
+              Разработка сайта:{" "}
+              <a
+                href="https://t.me/TheVeksel"
+                target="_blank"
+                rel="noopener"
+                className="text-[#d7c7a0] transition hover:text-[#f3e5c0]"
+              >
+                @TheVeksel
+              </a>
+            </p>
           </div>
         </div>
       </div>
