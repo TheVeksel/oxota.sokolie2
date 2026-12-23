@@ -24,8 +24,8 @@ export function ContactSection() {
             Планируйте визит заранее.
           </h2>
           <p className="mt-4 max-w-xl text-sm leading-6 text-white/68">
-            Свяжитесь с нами для бронирования, частных мероприятий,
-            охотничьих программ или проживания.
+            Свяжитесь с нами для бронирования, частных мероприятий, охотничьих
+            программ или проживания.
           </p>
 
           <div className="mt-8 space-y-4 text-sm text-white/78">
@@ -98,17 +98,25 @@ export function ContactSection() {
                 </div>
               </div>
 
-              <div className="mt-8 rounded-3xl border border-white/10 bg-white/[0.035] p-5">
+              <div className="mt-8 space-y-3">
+                <a
+                  href={`mailto:${officeEmail}`}
+                  className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.035] px-4 py-3 text-sm text-white/72 transition hover:border-[#d7c7a0]/40 hover:text-white"
+                >
+                  <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.06] text-[#d7c7a0]">
+                    <Mail className="h-4 w-4" />
+                  </span>
+                  <span className="truncate">{officeEmail}</span>
+                </a>
                 <Link
                   href="/contacts"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#d7c7a0] px-6 py-4 text-base font-medium text-[#0b0f0b] transition hover:bg-[#ead9b6]"
+                  className="group flex items-center justify-between gap-3 rounded-2xl border border-[#d7c7a0]/35 bg-[#d7c7a0]/10 py-2 pl-5 pr-2 text-sm font-medium whitespace-nowrap text-[#f3e5c0] transition hover:border-[#d7c7a0] hover:bg-[#d7c7a0] hover:text-[#0b0f0b]"
                 >
-                  Открыть страницу контактов <ArrowRight className="h-5 w-5" />
+                  Открыть контакты
+                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#d7c7a0] text-[#0b0f0b] transition group-hover:bg-[#0b0f0b] group-hover:text-[#d7c7a0]">
+                    <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
+                  </span>
                 </Link>
-                <div className="mt-4 flex items-center gap-2 text-sm text-white/62">
-                  <Mail className="h-4 w-4 text-[#d7c7a0]" />
-                  {officeEmail}
-                </div>
               </div>
             </div>
           </div>

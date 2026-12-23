@@ -28,11 +28,6 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  icons: {
-    icon: "/logo.jpg",
-    apple: "/logo.jpg",
-    shortcut: "/logo.jpg",
-  },
   openGraph: {
     type: "website",
     locale: "ru_RU",

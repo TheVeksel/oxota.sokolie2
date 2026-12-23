@@ -6,7 +6,7 @@ import { AccommodationPricePage } from "../../components/pricing/AccommodationPr
 export const metadata: Metadata = {
   title: "Аренда домов для проживания",
   description:
-    "Гостевые дома на территории охотничьих угодий в Соколье: Медвежья берлога, Лисья нора. Цены на проживание, фото и условия аренды.",
+    "Дома на территории охотничьих угодий Соколье: Медвежья берлога, Лисья нора и Мишкин бор. Цены, фото, условия заезда и онлайн-бронирование на sokolie-camp.ru.",
   alternates: {
     canonical: "/accommodation-prices",
   },
