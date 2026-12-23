@@ -1,4 +1,5 @@
 import { Award } from "lucide-react";
+import Image from "next/image";
 
 import { aboutStats } from "./content";
 
@@ -11,10 +12,17 @@ export function AboutSection() {
             Об угодьях
           </p>
           <h2 className="max-w-xl text-4xl font-semibold tracking-tight sm:text-5xl">
-            Частные охотничьи угодья, созданные для природы, тишины и уверенного сервиса.
+            Частные охотничьи угодья, созданные для природы, тишины и уверенного
+            сервиса.
           </h2>
           <p className="mt-6 max-w-xl text-base leading-7 text-white/68">
-            В часе езды от Санкт-Петербурга находится охотничье хозяйство «Соколье». Территория от г. Всеволожска по Дороге Жизни левая сторона и до пересечения с трассой А -120. Идеальное место для любителей отдыха на природе. Прекрасная экология: кристально чистый воздух, уникальная природа, пейзажи, водоёмы: Сокольи озёра, река Морье, Лепсари, Кориоя, Лепоя и др. Все это создает отличные условия для отдыха и экологического туризма
+            В часе езды от Санкт-Петербурга находится охотничье хозяйство
+            «Соколье». Территория от г. Всеволожска по Дороге Жизни левая
+            сторона и до пересечения с трассой А -120. Идеальное место для
+            любителей отдыха на природе. Прекрасная экология: кристально чистый
+            воздух, уникальная природа, пейзажи, водоёмы: Сокольи озёра, река
+            Морье, Лепсари, Кориоя, Лепоя и др. Все это создает отличные условия
+            для отдыха и экологического туризма
           </p>
           <p className="mt-4 max-w-xl text-base leading-7 text-white/68">
             Будь то охота, уикенд на природе или частное событие, здесь всё
@@ -36,13 +44,15 @@ export function AboutSection() {
 
         <div className="relative">
           <div className="absolute -inset-4 rounded-[36px] bg-[#d7c7a0]/10 blur-3xl" />
-          <div
-            className="relative min-h-[34rem] overflow-hidden rounded-[36px] border border-white/10 bg-cover bg-center shadow-2xl shadow-black/40"
-            style={{
-              backgroundImage:
-                "linear-gradient(to top, rgba(5,7,5,0.8), rgba(5,7,5,0.12)), url('/map.jpg')",
-            }}
-          >
+          <div className="relative min-h-[34rem] overflow-hidden rounded-[36px] border border-white/10 shadow-2xl shadow-black/40">
+            <Image
+              src="/sokolie-night.jpg"
+              alt="Гостевые дома у реки в охотничьих угодьях Соколье вечером"
+              fill
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              className="object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050705]/80 via-[#050705]/10 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
               <div className="max-w-sm rounded-3xl border border-white/10 bg-black/35 p-5 backdrop-blur-md">
                 <div className="mb-4 flex items-center gap-2 text-[#d7c7a0]">
